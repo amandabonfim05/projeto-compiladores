@@ -1,0 +1,34 @@
+Código da Equipe: Eq04
+
+Componentes:
+Álvaro Filipe Silva Dultra; alvaro.dultra@ucsal.edu.br; (71)99981-2530
+Amanda Torres Case Bonfim; amanda.bonfim@ucsal.edu.br; (71)99705-0205
+Luca Requião Da Silva França; lucarequiao.franca@ucsal.edu.br; (71)98896-1695
+Melissa Victor Araújo; melissa.araujo@ucsal.edu.br; (71)99623-3886
+
+                    RELATÓRIO DA TABELA DE SÍMBOLOS.
+                    Texto fonte analisado: T16_programname.262
+
+Entrada: 1, Código: C03, Lexeme: PROG1,
+QtdCharsAntesTrunc: 5, QtdCharDepoisTrunc: 5,
+TipoSimb: -, Linhas: (1).
+----------------------------------------------------------------
+Entrada: 2, Código: C01, Lexeme: X,
+QtdCharsAntesTrunc: 1, QtdCharDepoisTrunc: 1,
+TipoSimb: -, Linhas: (2).
+----------------------------------------------------------------
+Entrada: 3, Código: C01, Lexeme: Y_1,
+QtdCharsAntesTrunc: 3, QtdCharDepoisTrunc: 3,
+TipoSimb: -, Linhas: (2).
+----------------------------------------------------------------
+Entrada: 4, Código: C02, Lexeme: MEDIA,
+QtdCharsAntesTrunc: 5, QtdCharDepoisTrunc: 5,
+TipoSimb: -, Linhas: (5).
+----------------------------------------------------------------
+Entrada: 5, Código: C01, Lexeme: A,
+QtdCharsAntesTrunc: 1, QtdCharDepoisTrunc: 1,
+TipoSimb: -, Linhas: (5, 6).
+----------------------------------------------------------------
+Entrada: 6, Código: C01, Lexeme: B,
+QtdCharsAntesTrunc: 1, QtdCharDepoisTrunc: 1,
+TipoSimb: -, Linhas: (5, 6).

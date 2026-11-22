@@ -1,0 +1,94 @@
+Código da Equipe: Eq04
+
+Componentes:
+Álvaro Filipe Silva Dultra; alvaro.dultra@ucsal.edu.br; (71)99981-2530
+Amanda Torres Case Bonfim; amanda.bonfim@ucsal.edu.br; (71)99705-0205
+Luca Requião Da Silva França; lucarequiao.franca@ucsal.edu.br; (71)98896-1695
+Melissa Victor Araújo; melissa.araujo@ucsal.edu.br; (71)99623-3886
+
+                    RELATÓRIO DA TABELA DE SÍMBOLOS.
+                    Texto fonte analisado: T19_extras.262
+
+Entrada: 1, Código: C01, Lexeme: X,
+QtdCharsAntesTrunc: 1, QtdCharDepoisTrunc: 1,
+TipoSimb: -, Linhas: (1, 1).
+----------------------------------------------------------------
+Entrada: 2, Código: C06, Lexeme: 1,
+QtdCharsAntesTrunc: 1, QtdCharDepoisTrunc: 1,
+TipoSimb: IN, Linhas: (1).
+----------------------------------------------------------------
+Entrada: 3, Código: C01, Lexeme: A,
+QtdCharsAntesTrunc: 1, QtdCharDepoisTrunc: 1,
+TipoSimb: -, Linhas: (1).
+----------------------------------------------------------------
+Entrada: 4, Código: C01, Lexeme: B,
+QtdCharsAntesTrunc: 1, QtdCharDepoisTrunc: 1,
+TipoSimb: -, Linhas: (1).
+----------------------------------------------------------------
+Entrada: 5, Código: C01, Lexeme: C,
+QtdCharsAntesTrunc: 1, QtdCharDepoisTrunc: 1,
+TipoSimb: -, Linhas: (1).
+----------------------------------------------------------------
+Entrada: 6, Código: C01, Lexeme: D,
+QtdCharsAntesTrunc: 1, QtdCharDepoisTrunc: 1,
+TipoSimb: -, Linhas: (1).
+----------------------------------------------------------------
+Entrada: 7, Código: C01, Lexeme: E,
+QtdCharsAntesTrunc: 1, QtdCharDepoisTrunc: 1,
+TipoSimb: -, Linhas: (1, 1).
+----------------------------------------------------------------
+Entrada: 8, Código: C01, Lexeme: F,
+QtdCharsAntesTrunc: 1, QtdCharDepoisTrunc: 1,
+TipoSimb: -, Linhas: (1).
+----------------------------------------------------------------
+Entrada: 9, Código: C01, Lexeme: G,
+QtdCharsAntesTrunc: 1, QtdCharDepoisTrunc: 1,
+TipoSimb: -, Linhas: (1).
+----------------------------------------------------------------
+Entrada: 10, Código: C01, Lexeme: H,
+QtdCharsAntesTrunc: 1, QtdCharDepoisTrunc: 1,
+TipoSimb: -, Linhas: (1).
+----------------------------------------------------------------
+Entrada: 11, Código: C01, Lexeme: I,
+QtdCharsAntesTrunc: 1, QtdCharDepoisTrunc: 1,
+TipoSimb: -, Linhas: (1).
+----------------------------------------------------------------
+Entrada: 12, Código: C01, Lexeme: J,
+QtdCharsAntesTrunc: 1, QtdCharDepoisTrunc: 1,
+TipoSimb: -, Linhas: (1).
+----------------------------------------------------------------
+Entrada: 13, Código: C07, Lexeme: 1.5E+3,
+QtdCharsAntesTrunc: 6, QtdCharDepoisTrunc: 6,
+TipoSimb: FP, Linhas: (1).
+----------------------------------------------------------------
+Entrada: 14, Código: C07, Lexeme: 2.0,
+QtdCharsAntesTrunc: 3, QtdCharDepoisTrunc: 3,
+TipoSimb: FP, Linhas: (1).
+----------------------------------------------------------------
+Entrada: 15, Código: C06, Lexeme: 12,
+QtdCharsAntesTrunc: 2, QtdCharDepoisTrunc: 2,
+TipoSimb: IN, Linhas: (1).
+----------------------------------------------------------------
+Entrada: 16, Código: C01, Lexeme: Y,
+QtdCharsAntesTrunc: 1, QtdCharDepoisTrunc: 1,
+TipoSimb: -, Linhas: (2).
+----------------------------------------------------------------
+Entrada: 17, Código: C01, Lexeme: Z,
+QtdCharsAntesTrunc: 1, QtdCharDepoisTrunc: 1,
+TipoSimb: -, Linhas: (2).
+----------------------------------------------------------------
+Entrada: 18, Código: C01, Lexeme: AB,
+QtdCharsAntesTrunc: 2, QtdCharDepoisTrunc: 2,
+TipoSimb: -, Linhas: (3).
+----------------------------------------------------------------
+Entrada: 19, Código: C01, Lexeme: Q,
+QtdCharsAntesTrunc: 1, QtdCharDepoisTrunc: 1,
+TipoSimb: -, Linhas: (3).
+----------------------------------------------------------------
+Entrada: 20, Código: C06, Lexeme: 5,
+QtdCharsAntesTrunc: 1, QtdCharDepoisTrunc: 1,
+TipoSimb: IN, Linhas: (3).
+----------------------------------------------------------------
+Entrada: 21, Código: C07, Lexeme: 1234567890123456789012345678.1,
+QtdCharsAntesTrunc: 32, QtdCharDepoisTrunc: 30,
+TipoSimb: FP, Linhas: (4).

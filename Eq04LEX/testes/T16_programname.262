@@ -1,0 +1,9 @@
+program prog1 declarations
+ varType integer : x , y_1
+endDeclarations
+functions
+ funcType real : media ( paramType real : a , b )
+ return a + b
+ endFunction
+endFunctions
+endProgram
